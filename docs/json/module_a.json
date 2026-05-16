@@ -1,0 +1,136 @@
+{
+  "name": "module_a",
+  "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_a.py",
+  "docstring": "测试模块A - 用于测试重名类功能",
+  "constants": [
+    {
+      "name": "VERSION",
+      "value": "\"1.0.0\"",
+      "lineno": 3
+    }
+  ],
+  "classes": [
+    {
+      "name": "User",
+      "lineno": 6,
+      "bases": [],
+      "docstring": "用户类A\n\n这个类在module_a中定义",
+      "methods": [
+        {
+          "name": "__init__",
+          "lineno": 12,
+          "params": [
+            {
+              "name": "self",
+              "type": "",
+              "default": ""
+            },
+            {
+              "name": "name",
+              "type": "str",
+              "default": ""
+            },
+            {
+              "name": "age",
+              "type": "int",
+              "default": ""
+            }
+          ],
+          "return_type": "",
+          "docstring": "初始化用户\n\nArgs:\n    name: 用户名，这是一个很长的描述，\n        需要多行才能显示完整\n    age: 用户年龄",
+          "parsed_doc": {
+            "description": "初始化用户",
+            "args": [
+              {
+                "name": "name",
+                "type": "",
+                "desc": "用户名，这是一个很长的描述， 需要多行才能显示完整"
+              },
+              {
+                "name": "age",
+                "type": "",
+                "desc": "用户年龄"
+              }
+            ],
+            "returns": [],
+            "raises": [],
+            "examples": ""
+          }
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "name": "__init__",
+      "lineno": 12,
+      "params": [
+        {
+          "name": "self",
+          "type": "",
+          "default": ""
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "default": ""
+        },
+        {
+          "name": "age",
+          "type": "int",
+          "default": ""
+        }
+      ],
+      "return_type": "",
+      "docstring": "初始化用户\n\nArgs:\n    name: 用户名，这是一个很长的描述，\n        需要多行才能显示完整\n    age: 用户年龄",
+      "parsed_doc": {
+        "description": "初始化用户",
+        "args": [
+          {
+            "name": "name",
+            "type": "",
+            "desc": "用户名，这是一个很长的描述， 需要多行才能显示完整"
+          },
+          {
+            "name": "age",
+            "type": "",
+            "desc": "用户年龄"
+          }
+        ],
+        "returns": [],
+        "raises": [],
+        "examples": ""
+      }
+    },
+    {
+      "name": "process_user",
+      "lineno": 24,
+      "params": [
+        {
+          "name": "user",
+          "type": "User",
+          "default": ""
+        }
+      ],
+      "return_type": "bool",
+      "docstring": "处理用户\n\nArgs:\n    user: 要处理的用户对象，\n        类型是本模块中的User类\n\nReturns:\n    处理是否成功",
+      "parsed_doc": {
+        "description": "处理用户",
+        "args": [
+          {
+            "name": "user",
+            "type": "",
+            "desc": "要处理的用户对象， 类型是本模块中的User类"
+          }
+        ],
+        "returns": [
+          {
+            "desc": "处理是否成功"
+          }
+        ],
+        "raises": [],
+        "examples": ""
+      }
+    }
+  ]
+}

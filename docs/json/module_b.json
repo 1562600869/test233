@@ -1,0 +1,146 @@
+{
+  "name": "module_b",
+  "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_b.py",
+  "docstring": "测试模块B - 用于测试重名类功能",
+  "constants": [
+    {
+      "name": "DEBUG",
+      "value": "True",
+      "lineno": 3
+    }
+  ],
+  "classes": [
+    {
+      "name": "User",
+      "lineno": 6,
+      "bases": [],
+      "docstring": "用户类B\n\n这个类在module_b中定义，与module_a中的User重名",
+      "methods": [
+        {
+          "name": "__init__",
+          "lineno": 12,
+          "params": [
+            {
+              "name": "self",
+              "type": "",
+              "default": ""
+            },
+            {
+              "name": "user_id",
+              "type": "int",
+              "default": ""
+            },
+            {
+              "name": "email",
+              "type": "str",
+              "default": ""
+            }
+          ],
+          "return_type": "",
+          "docstring": "初始化用户\n\nArgs:\n    user_id: 用户ID，数字类型\n    email: 用户邮箱地址，\n        需要符合邮箱格式",
+          "parsed_doc": {
+            "description": "初始化用户",
+            "args": [
+              {
+                "name": "user_id",
+                "type": "",
+                "desc": "用户ID，数字类型"
+              },
+              {
+                "name": "email",
+                "type": "",
+                "desc": "用户邮箱地址， 需要符合邮箱格式"
+              }
+            ],
+            "returns": [],
+            "raises": [],
+            "examples": ""
+          }
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "name": "__init__",
+      "lineno": 12,
+      "params": [
+        {
+          "name": "self",
+          "type": "",
+          "default": ""
+        },
+        {
+          "name": "user_id",
+          "type": "int",
+          "default": ""
+        },
+        {
+          "name": "email",
+          "type": "str",
+          "default": ""
+        }
+      ],
+      "return_type": "",
+      "docstring": "初始化用户\n\nArgs:\n    user_id: 用户ID，数字类型\n    email: 用户邮箱地址，\n        需要符合邮箱格式",
+      "parsed_doc": {
+        "description": "初始化用户",
+        "args": [
+          {
+            "name": "user_id",
+            "type": "",
+            "desc": "用户ID，数字类型"
+          },
+          {
+            "name": "email",
+            "type": "",
+            "desc": "用户邮箱地址， 需要符合邮箱格式"
+          }
+        ],
+        "returns": [],
+        "raises": [],
+        "examples": ""
+      }
+    },
+    {
+      "name": "send_email",
+      "lineno": 24,
+      "params": [
+        {
+          "name": "user",
+          "type": "User",
+          "default": ""
+        },
+        {
+          "name": "message",
+          "type": "str",
+          "default": ""
+        }
+      ],
+      "return_type": "bool",
+      "docstring": "发送邮件给用户\n\nArgs:\n    user: 要发送邮件的用户对象，\n        类型是本模块中的User类\n    message: 邮件内容\n\nReturns:\n    发送是否成功",
+      "parsed_doc": {
+        "description": "发送邮件给用户",
+        "args": [
+          {
+            "name": "user",
+            "type": "",
+            "desc": "要发送邮件的用户对象， 类型是本模块中的User类"
+          },
+          {
+            "name": "message",
+            "type": "",
+            "desc": "邮件内容"
+          }
+        ],
+        "returns": [
+          {
+            "desc": "发送是否成功"
+          }
+        ],
+        "raises": [],
+        "examples": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "name": "module_google",
+  "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_google.py",
+  "docstring": "Google风格docstring测试模块\n\n这个模块演示了Google风格的文档字符串格式。",
+  "constants": [
+    {
+      "name": "VERSION",
+      "value": "\"1.0.0\"",
+      "lineno": 6
+    },
+    {
+      "name": "MAX_RETRIES",
+      "value": "3",
+      "lineno": 7
+    }
+  ],
+  "classes": [
+    {
+      "name": "User",
+      "lineno": 10,
+      "bases": [],
+      "docstring": "用户类，用于表示系统中的用户信息。\n\n这个类包含了用户的基本信息和相关操作方法。",
+      "methods": [
+        {
+          "name": "__init__",
+          "lineno": 16,
+          "params": [
+            {
+              "name": "self",
+              "type": "",
+              "default": ""
+            },
+            {
+              "name": "name",
+              "type": "str",
+              "default": ""
+            },
+            {
+              "name": "age",
+              "type": "int",
+              "default": ""
+            }
+          ],
+          "return_type": "",
+          "docstring": "初始化用户对象。\n\nArgs:\n    name: 用户名\n    age: 用户年龄",
+          "parsed_doc": {
+            "description": "初始化用户对象。",
+            "args": [
+              {
+                "name": "name",
+                "type": "",
+                "desc": "用户名"
+              },
+              {
+                "name": "age",
+                "type": "",
+                "desc": "用户年龄"
+              }
+            ],
+            "returns": [],
+            "raises": [],
+            "examples": ""
+          }
+        },
+        {
+          "name": "get_info",
+          "lineno": 26,
+          "params": [
+            {
+              "name": "self",
+              "type": "",
+              "default": ""
+            }
+          ],
+          "return_type": "str",
+          "docstring": "获取用户信息字符串。\n\nReturns:\n    格式化的用户信息字符串\n    \nRaises:\n    ValueError: 当用户名为空时抛出\n    \nExamples:\n    >>> user = User(\"张三\", 25)\n    >>> user.get_info()\n    '张三, 25岁'",
+          "parsed_doc": {
+            "description": "获取用户信息字符串。",
+            "args": [],
+            "returns": [
+              {
+                "desc": "格式化的用户信息字符串"
+              }
+            ],
+            "raises": [
+              {
+                "exception": "ValueError",
+                "desc": "当用户名为空时抛出"
+              },
+              {
+                "desc": ""
+              }
+            ],
+            "examples": ">>> user = User(\"张三\", 25)\n    >>> user.get_info()\n    '张三, 25岁'"
+          }
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "name": "__init__",
+      "lineno": 16,
+      "params": [
+        {
+          "name": "self",
+          "type": "",
+          "default": ""
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "default": ""
+        },
+        {
+          "name": "age",
+          "type": "int",
+          "default": ""
+        }
+      ],
+      "return_type": "",
+      "docstring": "初始化用户对象。\n\nArgs:\n    name: 用户名\n    age: 用户年龄",
+      "parsed_doc": {
+        "description": "初始化用户对象。",
+        "args": [
+          {
+            "name": "name",
+            "type": "",
+            "desc": "用户名"
+          },
+          {
+            "name": "age",
+            "type": "",
+            "desc": "用户年龄"
+          }
+        ],
+        "returns": [],
+        "raises": [],
+        "examples": ""
+      }
+    },
+    {
+      "name": "get_info",
+      "lineno": 26,
+      "params": [
+        {
+          "name": "self",
+          "type": "",
+          "default": ""
+        }
+      ],
+      "return_type": "str",
+      "docstring": "获取用户信息字符串。\n\nReturns:\n    格式化的用户信息字符串\n    \nRaises:\n    ValueError: 当用户名为空时抛出\n    \nExamples:\n    >>> user = User(\"张三\", 25)\n    >>> user.get_info()\n    '张三, 25岁'",
+      "parsed_doc": {
+        "description": "获取用户信息字符串。",
+        "args": [],
+        "returns": [
+          {
+            "desc": "格式化的用户信息字符串"
+          }
+        ],
+        "raises": [
+          {
+            "exception": "ValueError",
+            "desc": "当用户名为空时抛出"
+          },
+          {
+            "desc": ""
+          }
+        ],
+        "examples": ">>> user = User(\"张三\", 25)\n    >>> user.get_info()\n    '张三, 25岁'"
+      }
+    },
+    {
+      "name": "calculate_sum",
+      "lineno": 45,
+      "params": [
+        {
+          "name": "a",
+          "type": "int",
+          "default": ""
+        },
+        {
+          "name": "b",
+          "type": "int",
+          "default": ""
+        }
+      ],
+      "return_type": "int",
+      "docstring": "计算两个整数的和。\n\nArgs:\n    a: 第一个整数\n    b: 第二个整数\n    \nReturns:\n    两个整数相加的结果",
+      "parsed_doc": {
+        "description": "计算两个整数的和。",
+        "args": [
+          {
+            "name": "a",
+            "type": "",
+            "desc": "第一个整数"
+          },
+          {
+            "name": "b",
+            "type": "",
+            "desc": "第二个整数"
+          }
+        ],
+        "returns": [
+          {
+            "desc": "两个整数相加的结果"
+          }
+        ],
+        "raises": [],
+        "examples": ""
+      }
+    }
+  ]
+}

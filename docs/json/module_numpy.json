@@ -1,0 +1,189 @@
+{
+  "name": "module_numpy",
+  "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_numpy.py",
+  "docstring": "NumPy风格docstring测试模块\n\n这个模块演示了NumPy风格的文档字符串格式。",
+  "constants": [
+    {
+      "name": "AUTHOR",
+      "value": "\"测试作者\"",
+      "lineno": 6
+    },
+    {
+      "name": "DEBUG",
+      "value": "True",
+      "lineno": 7
+    }
+  ],
+  "classes": [
+    {
+      "name": "Calculator",
+      "lineno": 10,
+      "bases": [],
+      "docstring": "计算器类，提供基本数学运算功能。\n\n这个类实现了常见的数学运算，包括加减乘除等。",
+      "methods": [
+        {
+          "name": "__init__",
+          "lineno": 16,
+          "params": [
+            {
+              "name": "self",
+              "type": "",
+              "default": ""
+            },
+            {
+              "name": "initial_value",
+              "type": "float",
+              "default": ""
+            }
+          ],
+          "return_type": "",
+          "docstring": "Parameters\n----------\ninitial_value : float, optional\n    计算器的初始值，默认为0.0",
+          "parsed_doc": {
+            "description": "",
+            "args": [
+              {
+                "name": "initial_value",
+                "type": "float, optional",
+                "desc": " 计算器的初始值，默认为0.0"
+              }
+            ],
+            "returns": [],
+            "raises": [],
+            "examples": ""
+          }
+        },
+        {
+          "name": "add",
+          "lineno": 25,
+          "params": [
+            {
+              "name": "self",
+              "type": "",
+              "default": ""
+            },
+            {
+              "name": "number",
+              "type": "float",
+              "default": ""
+            }
+          ],
+          "return_type": "float",
+          "docstring": "加法运算。\n\nParameters\n----------\nnumber : float\n    要加上的数字\n    \nReturns\n-------\nfloat\n    加法运算后的结果\n    \nExamples\n--------\n>>> calc = Calculator(10)\n>>> calc.add(5)\n15.0",
+          "parsed_doc": {
+            "description": "加法运算。",
+            "args": [
+              {
+                "name": "number",
+                "type": "float",
+                "desc": " 要加上的数字"
+              }
+            ],
+            "returns": [],
+            "raises": [],
+            "examples": "--------\n>>> calc = Calculator(10)\n>>> calc.add(5)\n15.0"
+          }
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "name": "__init__",
+      "lineno": 16,
+      "params": [
+        {
+          "name": "self",
+          "type": "",
+          "default": ""
+        },
+        {
+          "name": "initial_value",
+          "type": "float",
+          "default": ""
+        }
+      ],
+      "return_type": "",
+      "docstring": "Parameters\n----------\ninitial_value : float, optional\n    计算器的初始值，默认为0.0",
+      "parsed_doc": {
+        "description": "",
+        "args": [
+          {
+            "name": "initial_value",
+            "type": "float, optional",
+            "desc": " 计算器的初始值，默认为0.0"
+          }
+        ],
+        "returns": [],
+        "raises": [],
+        "examples": ""
+      }
+    },
+    {
+      "name": "add",
+      "lineno": 25,
+      "params": [
+        {
+          "name": "self",
+          "type": "",
+          "default": ""
+        },
+        {
+          "name": "number",
+          "type": "float",
+          "default": ""
+        }
+      ],
+      "return_type": "float",
+      "docstring": "加法运算。\n\nParameters\n----------\nnumber : float\n    要加上的数字\n    \nReturns\n-------\nfloat\n    加法运算后的结果\n    \nExamples\n--------\n>>> calc = Calculator(10)\n>>> calc.add(5)\n15.0",
+      "parsed_doc": {
+        "description": "加法运算。",
+        "args": [
+          {
+            "name": "number",
+            "type": "float",
+            "desc": " 要加上的数字"
+          }
+        ],
+        "returns": [],
+        "raises": [],
+        "examples": "--------\n>>> calc = Calculator(10)\n>>> calc.add(5)\n15.0"
+      }
+    },
+    {
+      "name": "multiply",
+      "lineno": 48,
+      "params": [
+        {
+          "name": "a",
+          "type": "float",
+          "default": ""
+        },
+        {
+          "name": "b",
+          "type": "float",
+          "default": ""
+        }
+      ],
+      "return_type": "float",
+      "docstring": "乘法函数，计算两个数的乘积。\n\nParameters\n----------\na : float\n    第一个乘数\nb : float\n    第二个乘数\n    \nReturns\n-------\nfloat\n    两个数的乘积",
+      "parsed_doc": {
+        "description": "乘法函数，计算两个数的乘积。",
+        "args": [
+          {
+            "name": "a",
+            "type": "float",
+            "desc": " 第一个乘数"
+          },
+          {
+            "name": "b",
+            "type": "float",
+            "desc": " 第二个乘数"
+          }
+        ],
+        "returns": [],
+        "raises": [],
+        "examples": ""
+      }
+    }
+  ]
+}

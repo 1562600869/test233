@@ -1,0 +1,234 @@
+{
+  "name": "module_rst",
+  "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_rst.py",
+  "docstring": "reStructuredText风格docstring测试模块\n\n这个模块演示了reStructuredText风格的文档字符串格式。",
+  "constants": [
+    {
+      "name": "API_KEY",
+      "value": "\"test-12345\"",
+      "lineno": 6
+    },
+    {
+      "name": "TIMEOUT",
+      "value": "30",
+      "lineno": 7
+    }
+  ],
+  "classes": [
+    {
+      "name": "Database",
+      "lineno": 10,
+      "bases": [],
+      "docstring": "数据库连接类。\n\n这个类用于管理数据库连接和执行查询操作。",
+      "methods": [
+        {
+          "name": "__init__",
+          "lineno": 16,
+          "params": [
+            {
+              "name": "self",
+              "type": "",
+              "default": ""
+            },
+            {
+              "name": "host",
+              "type": "str",
+              "default": ""
+            },
+            {
+              "name": "port",
+              "type": "int",
+              "default": ""
+            }
+          ],
+          "return_type": "",
+          "docstring": "初始化数据库连接。\n\n:param host: 数据库主机地址\n:type host: str\n:param port: 数据库端口号\n:type port: int",
+          "parsed_doc": {
+            "description": "初始化数据库连接。",
+            "args": [
+              {
+                "name": "host",
+                "type": "str",
+                "desc": "数据库主机地址"
+              },
+              {
+                "name": "port",
+                "type": "int",
+                "desc": "数据库端口号"
+              }
+            ],
+            "returns": [],
+            "raises": [],
+            "examples": ""
+          }
+        },
+        {
+          "name": "query",
+          "lineno": 27,
+          "params": [
+            {
+              "name": "self",
+              "type": "",
+              "default": ""
+            },
+            {
+              "name": "sql",
+              "type": "str",
+              "default": ""
+            }
+          ],
+          "return_type": "list",
+          "docstring": "执行SQL查询。\n\n:param sql: 要执行的SQL语句\n:type sql: str\n:return: 查询结果列表\n:rtype: list\n:raises ValueError: 当SQL语句为空时抛出",
+          "parsed_doc": {
+            "description": "执行SQL查询。",
+            "args": [
+              {
+                "name": "sql",
+                "type": "str",
+                "desc": "要执行的SQL语句"
+              }
+            ],
+            "returns": [
+              {
+                "type": "list",
+                "desc": "查询结果列表"
+              }
+            ],
+            "raises": [
+              {
+                "exception": "ValueError",
+                "desc": "当SQL语句为空时抛出"
+              }
+            ],
+            "examples": ""
+          }
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "name": "__init__",
+      "lineno": 16,
+      "params": [
+        {
+          "name": "self",
+          "type": "",
+          "default": ""
+        },
+        {
+          "name": "host",
+          "type": "str",
+          "default": ""
+        },
+        {
+          "name": "port",
+          "type": "int",
+          "default": ""
+        }
+      ],
+      "return_type": "",
+      "docstring": "初始化数据库连接。\n\n:param host: 数据库主机地址\n:type host: str\n:param port: 数据库端口号\n:type port: int",
+      "parsed_doc": {
+        "description": "初始化数据库连接。",
+        "args": [
+          {
+            "name": "host",
+            "type": "str",
+            "desc": "数据库主机地址"
+          },
+          {
+            "name": "port",
+            "type": "int",
+            "desc": "数据库端口号"
+          }
+        ],
+        "returns": [],
+        "raises": [],
+        "examples": ""
+      }
+    },
+    {
+      "name": "query",
+      "lineno": 27,
+      "params": [
+        {
+          "name": "self",
+          "type": "",
+          "default": ""
+        },
+        {
+          "name": "sql",
+          "type": "str",
+          "default": ""
+        }
+      ],
+      "return_type": "list",
+      "docstring": "执行SQL查询。\n\n:param sql: 要执行的SQL语句\n:type sql: str\n:return: 查询结果列表\n:rtype: list\n:raises ValueError: 当SQL语句为空时抛出",
+      "parsed_doc": {
+        "description": "执行SQL查询。",
+        "args": [
+          {
+            "name": "sql",
+            "type": "str",
+            "desc": "要执行的SQL语句"
+          }
+        ],
+        "returns": [
+          {
+            "type": "list",
+            "desc": "查询结果列表"
+          }
+        ],
+        "raises": [
+          {
+            "exception": "ValueError",
+            "desc": "当SQL语句为空时抛出"
+          }
+        ],
+        "examples": ""
+      }
+    },
+    {
+      "name": "divide",
+      "lineno": 41,
+      "params": [
+        {
+          "name": "a",
+          "type": "float",
+          "default": ""
+        },
+        {
+          "name": "b",
+          "type": "float",
+          "default": ""
+        }
+      ],
+      "return_type": "float",
+      "docstring": "除法函数，计算两个数的商。\n\n:param a: 被除数\n:type a: float\n:param b: 除数\n:type b: float\n:return: 两个数相除的结果\n:rtype: float",
+      "parsed_doc": {
+        "description": "除法函数，计算两个数的商。",
+        "args": [
+          {
+            "name": "a",
+            "type": "float",
+            "desc": "被除数"
+          },
+          {
+            "name": "b",
+            "type": "float",
+            "desc": "除数"
+          }
+        ],
+        "returns": [
+          {
+            "type": "float",
+            "desc": "两个数相除的结果"
+          }
+        ],
+        "raises": [],
+        "examples": ""
+      }
+    }
+  ]
+}

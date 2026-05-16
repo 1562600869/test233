@@ -1,0 +1,922 @@
+[
+  {
+    "name": "module_a",
+    "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_a.py",
+    "docstring": "测试模块A - 用于测试重名类功能",
+    "constants": [
+      {
+        "name": "VERSION",
+        "value": "\"1.0.0\"",
+        "lineno": 3
+      }
+    ],
+    "classes": [
+      {
+        "name": "User",
+        "lineno": 6,
+        "bases": [],
+        "docstring": "用户类A\n\n这个类在module_a中定义",
+        "methods": [
+          {
+            "name": "__init__",
+            "lineno": 12,
+            "params": [
+              {
+                "name": "self",
+                "type": "",
+                "default": ""
+              },
+              {
+                "name": "name",
+                "type": "str",
+                "default": ""
+              },
+              {
+                "name": "age",
+                "type": "int",
+                "default": ""
+              }
+            ],
+            "return_type": "",
+            "docstring": "初始化用户\n\nArgs:\n    name: 用户名，这是一个很长的描述，\n        需要多行才能显示完整\n    age: 用户年龄",
+            "parsed_doc": {
+              "description": "初始化用户",
+              "args": [
+                {
+                  "name": "name",
+                  "type": "",
+                  "desc": "用户名，这是一个很长的描述， 需要多行才能显示完整"
+                },
+                {
+                  "name": "age",
+                  "type": "",
+                  "desc": "用户年龄"
+                }
+              ],
+              "returns": [],
+              "raises": [],
+              "examples": ""
+            }
+          }
+        ]
+      }
+    ],
+    "functions": [
+      {
+        "name": "__init__",
+        "lineno": 12,
+        "params": [
+          {
+            "name": "self",
+            "type": "",
+            "default": ""
+          },
+          {
+            "name": "name",
+            "type": "str",
+            "default": ""
+          },
+          {
+            "name": "age",
+            "type": "int",
+            "default": ""
+          }
+        ],
+        "return_type": "",
+        "docstring": "初始化用户\n\nArgs:\n    name: 用户名，这是一个很长的描述，\n        需要多行才能显示完整\n    age: 用户年龄",
+        "parsed_doc": {
+          "description": "初始化用户",
+          "args": [
+            {
+              "name": "name",
+              "type": "",
+              "desc": "用户名，这是一个很长的描述， 需要多行才能显示完整"
+            },
+            {
+              "name": "age",
+              "type": "",
+              "desc": "用户年龄"
+            }
+          ],
+          "returns": [],
+          "raises": [],
+          "examples": ""
+        }
+      },
+      {
+        "name": "process_user",
+        "lineno": 24,
+        "params": [
+          {
+            "name": "user",
+            "type": "User",
+            "default": ""
+          }
+        ],
+        "return_type": "bool",
+        "docstring": "处理用户\n\nArgs:\n    user: 要处理的用户对象，\n        类型是本模块中的User类\n\nReturns:\n    处理是否成功",
+        "parsed_doc": {
+          "description": "处理用户",
+          "args": [
+            {
+              "name": "user",
+              "type": "",
+              "desc": "要处理的用户对象， 类型是本模块中的User类"
+            }
+          ],
+          "returns": [
+            {
+              "desc": "处理是否成功"
+            }
+          ],
+          "raises": [],
+          "examples": ""
+        }
+      }
+    ]
+  },
+  {
+    "name": "module_google",
+    "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_google.py",
+    "docstring": "Google风格docstring测试模块\n\n这个模块演示了Google风格的文档字符串格式。",
+    "constants": [
+      {
+        "name": "VERSION",
+        "value": "\"1.0.0\"",
+        "lineno": 6
+      },
+      {
+        "name": "MAX_RETRIES",
+        "value": "3",
+        "lineno": 7
+      }
+    ],
+    "classes": [
+      {
+        "name": "User",
+        "lineno": 10,
+        "bases": [],
+        "docstring": "用户类，用于表示系统中的用户信息。\n\n这个类包含了用户的基本信息和相关操作方法。",
+        "methods": [
+          {
+            "name": "__init__",
+            "lineno": 16,
+            "params": [
+              {
+                "name": "self",
+                "type": "",
+                "default": ""
+              },
+              {
+                "name": "name",
+                "type": "str",
+                "default": ""
+              },
+              {
+                "name": "age",
+                "type": "int",
+                "default": ""
+              }
+            ],
+            "return_type": "",
+            "docstring": "初始化用户对象。\n\nArgs:\n    name: 用户名\n    age: 用户年龄",
+            "parsed_doc": {
+              "description": "初始化用户对象。",
+              "args": [
+                {
+                  "name": "name",
+                  "type": "",
+                  "desc": "用户名"
+                },
+                {
+                  "name": "age",
+                  "type": "",
+                  "desc": "用户年龄"
+                }
+              ],
+              "returns": [],
+              "raises": [],
+              "examples": ""
+            }
+          },
+          {
+            "name": "get_info",
+            "lineno": 26,
+            "params": [
+              {
+                "name": "self",
+                "type": "",
+                "default": ""
+              }
+            ],
+            "return_type": "str",
+            "docstring": "获取用户信息字符串。\n\nReturns:\n    格式化的用户信息字符串\n    \nRaises:\n    ValueError: 当用户名为空时抛出\n    \nExamples:\n    >>> user = User(\"张三\", 25)\n    >>> user.get_info()\n    '张三, 25岁'",
+            "parsed_doc": {
+              "description": "获取用户信息字符串。",
+              "args": [],
+              "returns": [
+                {
+                  "desc": "格式化的用户信息字符串"
+                }
+              ],
+              "raises": [
+                {
+                  "exception": "ValueError",
+                  "desc": "当用户名为空时抛出"
+                },
+                {
+                  "desc": ""
+                }
+              ],
+              "examples": ">>> user = User(\"张三\", 25)\n    >>> user.get_info()\n    '张三, 25岁'"
+            }
+          }
+        ]
+      }
+    ],
+    "functions": [
+      {
+        "name": "__init__",
+        "lineno": 16,
+        "params": [
+          {
+            "name": "self",
+            "type": "",
+            "default": ""
+          },
+          {
+            "name": "name",
+            "type": "str",
+            "default": ""
+          },
+          {
+            "name": "age",
+            "type": "int",
+            "default": ""
+          }
+        ],
+        "return_type": "",
+        "docstring": "初始化用户对象。\n\nArgs:\n    name: 用户名\n    age: 用户年龄",
+        "parsed_doc": {
+          "description": "初始化用户对象。",
+          "args": [
+            {
+              "name": "name",
+              "type": "",
+              "desc": "用户名"
+            },
+            {
+              "name": "age",
+              "type": "",
+              "desc": "用户年龄"
+            }
+          ],
+          "returns": [],
+          "raises": [],
+          "examples": ""
+        }
+      },
+      {
+        "name": "get_info",
+        "lineno": 26,
+        "params": [
+          {
+            "name": "self",
+            "type": "",
+            "default": ""
+          }
+        ],
+        "return_type": "str",
+        "docstring": "获取用户信息字符串。\n\nReturns:\n    格式化的用户信息字符串\n    \nRaises:\n    ValueError: 当用户名为空时抛出\n    \nExamples:\n    >>> user = User(\"张三\", 25)\n    >>> user.get_info()\n    '张三, 25岁'",
+        "parsed_doc": {
+          "description": "获取用户信息字符串。",
+          "args": [],
+          "returns": [
+            {
+              "desc": "格式化的用户信息字符串"
+            }
+          ],
+          "raises": [
+            {
+              "exception": "ValueError",
+              "desc": "当用户名为空时抛出"
+            },
+            {
+              "desc": ""
+            }
+          ],
+          "examples": ">>> user = User(\"张三\", 25)\n    >>> user.get_info()\n    '张三, 25岁'"
+        }
+      },
+      {
+        "name": "calculate_sum",
+        "lineno": 45,
+        "params": [
+          {
+            "name": "a",
+            "type": "int",
+            "default": ""
+          },
+          {
+            "name": "b",
+            "type": "int",
+            "default": ""
+          }
+        ],
+        "return_type": "int",
+        "docstring": "计算两个整数的和。\n\nArgs:\n    a: 第一个整数\n    b: 第二个整数\n    \nReturns:\n    两个整数相加的结果",
+        "parsed_doc": {
+          "description": "计算两个整数的和。",
+          "args": [
+            {
+              "name": "a",
+              "type": "",
+              "desc": "第一个整数"
+            },
+            {
+              "name": "b",
+              "type": "",
+              "desc": "第二个整数"
+            }
+          ],
+          "returns": [
+            {
+              "desc": "两个整数相加的结果"
+            }
+          ],
+          "raises": [],
+          "examples": ""
+        }
+      }
+    ]
+  },
+  {
+    "name": "module_numpy",
+    "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_numpy.py",
+    "docstring": "NumPy风格docstring测试模块\n\n这个模块演示了NumPy风格的文档字符串格式。",
+    "constants": [
+      {
+        "name": "AUTHOR",
+        "value": "\"测试作者\"",
+        "lineno": 6
+      },
+      {
+        "name": "DEBUG",
+        "value": "True",
+        "lineno": 7
+      }
+    ],
+    "classes": [
+      {
+        "name": "Calculator",
+        "lineno": 10,
+        "bases": [],
+        "docstring": "计算器类，提供基本数学运算功能。\n\n这个类实现了常见的数学运算，包括加减乘除等。",
+        "methods": [
+          {
+            "name": "__init__",
+            "lineno": 16,
+            "params": [
+              {
+                "name": "self",
+                "type": "",
+                "default": ""
+              },
+              {
+                "name": "initial_value",
+                "type": "float",
+                "default": ""
+              }
+            ],
+            "return_type": "",
+            "docstring": "Parameters\n----------\ninitial_value : float, optional\n    计算器的初始值，默认为0.0",
+            "parsed_doc": {
+              "description": "",
+              "args": [
+                {
+                  "name": "initial_value",
+                  "type": "float, optional",
+                  "desc": " 计算器的初始值，默认为0.0"
+                }
+              ],
+              "returns": [],
+              "raises": [],
+              "examples": ""
+            }
+          },
+          {
+            "name": "add",
+            "lineno": 25,
+            "params": [
+              {
+                "name": "self",
+                "type": "",
+                "default": ""
+              },
+              {
+                "name": "number",
+                "type": "float",
+                "default": ""
+              }
+            ],
+            "return_type": "float",
+            "docstring": "加法运算。\n\nParameters\n----------\nnumber : float\n    要加上的数字\n    \nReturns\n-------\nfloat\n    加法运算后的结果\n    \nExamples\n--------\n>>> calc = Calculator(10)\n>>> calc.add(5)\n15.0",
+            "parsed_doc": {
+              "description": "加法运算。",
+              "args": [
+                {
+                  "name": "number",
+                  "type": "float",
+                  "desc": " 要加上的数字"
+                }
+              ],
+              "returns": [],
+              "raises": [],
+              "examples": "--------\n>>> calc = Calculator(10)\n>>> calc.add(5)\n15.0"
+            }
+          }
+        ]
+      }
+    ],
+    "functions": [
+      {
+        "name": "__init__",
+        "lineno": 16,
+        "params": [
+          {
+            "name": "self",
+            "type": "",
+            "default": ""
+          },
+          {
+            "name": "initial_value",
+            "type": "float",
+            "default": ""
+          }
+        ],
+        "return_type": "",
+        "docstring": "Parameters\n----------\ninitial_value : float, optional\n    计算器的初始值，默认为0.0",
+        "parsed_doc": {
+          "description": "",
+          "args": [
+            {
+              "name": "initial_value",
+              "type": "float, optional",
+              "desc": " 计算器的初始值，默认为0.0"
+            }
+          ],
+          "returns": [],
+          "raises": [],
+          "examples": ""
+        }
+      },
+      {
+        "name": "add",
+        "lineno": 25,
+        "params": [
+          {
+            "name": "self",
+            "type": "",
+            "default": ""
+          },
+          {
+            "name": "number",
+            "type": "float",
+            "default": ""
+          }
+        ],
+        "return_type": "float",
+        "docstring": "加法运算。\n\nParameters\n----------\nnumber : float\n    要加上的数字\n    \nReturns\n-------\nfloat\n    加法运算后的结果\n    \nExamples\n--------\n>>> calc = Calculator(10)\n>>> calc.add(5)\n15.0",
+        "parsed_doc": {
+          "description": "加法运算。",
+          "args": [
+            {
+              "name": "number",
+              "type": "float",
+              "desc": " 要加上的数字"
+            }
+          ],
+          "returns": [],
+          "raises": [],
+          "examples": "--------\n>>> calc = Calculator(10)\n>>> calc.add(5)\n15.0"
+        }
+      },
+      {
+        "name": "multiply",
+        "lineno": 48,
+        "params": [
+          {
+            "name": "a",
+            "type": "float",
+            "default": ""
+          },
+          {
+            "name": "b",
+            "type": "float",
+            "default": ""
+          }
+        ],
+        "return_type": "float",
+        "docstring": "乘法函数，计算两个数的乘积。\n\nParameters\n----------\na : float\n    第一个乘数\nb : float\n    第二个乘数\n    \nReturns\n-------\nfloat\n    两个数的乘积",
+        "parsed_doc": {
+          "description": "乘法函数，计算两个数的乘积。",
+          "args": [
+            {
+              "name": "a",
+              "type": "float",
+              "desc": " 第一个乘数"
+            },
+            {
+              "name": "b",
+              "type": "float",
+              "desc": " 第二个乘数"
+            }
+          ],
+          "returns": [],
+          "raises": [],
+          "examples": ""
+        }
+      }
+    ]
+  },
+  {
+    "name": "module_b",
+    "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_b.py",
+    "docstring": "测试模块B - 用于测试重名类功能",
+    "constants": [
+      {
+        "name": "DEBUG",
+        "value": "True",
+        "lineno": 3
+      }
+    ],
+    "classes": [
+      {
+        "name": "User",
+        "lineno": 6,
+        "bases": [],
+        "docstring": "用户类B\n\n这个类在module_b中定义，与module_a中的User重名",
+        "methods": [
+          {
+            "name": "__init__",
+            "lineno": 12,
+            "params": [
+              {
+                "name": "self",
+                "type": "",
+                "default": ""
+              },
+              {
+                "name": "user_id",
+                "type": "int",
+                "default": ""
+              },
+              {
+                "name": "email",
+                "type": "str",
+                "default": ""
+              }
+            ],
+            "return_type": "",
+            "docstring": "初始化用户\n\nArgs:\n    user_id: 用户ID，数字类型\n    email: 用户邮箱地址，\n        需要符合邮箱格式",
+            "parsed_doc": {
+              "description": "初始化用户",
+              "args": [
+                {
+                  "name": "user_id",
+                  "type": "",
+                  "desc": "用户ID，数字类型"
+                },
+                {
+                  "name": "email",
+                  "type": "",
+                  "desc": "用户邮箱地址， 需要符合邮箱格式"
+                }
+              ],
+              "returns": [],
+              "raises": [],
+              "examples": ""
+            }
+          }
+        ]
+      }
+    ],
+    "functions": [
+      {
+        "name": "__init__",
+        "lineno": 12,
+        "params": [
+          {
+            "name": "self",
+            "type": "",
+            "default": ""
+          },
+          {
+            "name": "user_id",
+            "type": "int",
+            "default": ""
+          },
+          {
+            "name": "email",
+            "type": "str",
+            "default": ""
+          }
+        ],
+        "return_type": "",
+        "docstring": "初始化用户\n\nArgs:\n    user_id: 用户ID，数字类型\n    email: 用户邮箱地址，\n        需要符合邮箱格式",
+        "parsed_doc": {
+          "description": "初始化用户",
+          "args": [
+            {
+              "name": "user_id",
+              "type": "",
+              "desc": "用户ID，数字类型"
+            },
+            {
+              "name": "email",
+              "type": "",
+              "desc": "用户邮箱地址， 需要符合邮箱格式"
+            }
+          ],
+          "returns": [],
+          "raises": [],
+          "examples": ""
+        }
+      },
+      {
+        "name": "send_email",
+        "lineno": 24,
+        "params": [
+          {
+            "name": "user",
+            "type": "User",
+            "default": ""
+          },
+          {
+            "name": "message",
+            "type": "str",
+            "default": ""
+          }
+        ],
+        "return_type": "bool",
+        "docstring": "发送邮件给用户\n\nArgs:\n    user: 要发送邮件的用户对象，\n        类型是本模块中的User类\n    message: 邮件内容\n\nReturns:\n    发送是否成功",
+        "parsed_doc": {
+          "description": "发送邮件给用户",
+          "args": [
+            {
+              "name": "user",
+              "type": "",
+              "desc": "要发送邮件的用户对象， 类型是本模块中的User类"
+            },
+            {
+              "name": "message",
+              "type": "",
+              "desc": "邮件内容"
+            }
+          ],
+          "returns": [
+            {
+              "desc": "发送是否成功"
+            }
+          ],
+          "raises": [],
+          "examples": ""
+        }
+      }
+    ]
+  },
+  {
+    "name": "module_rst",
+    "filepath": "/Users/wangzhengnan/work/project/zqzl/test233/test_project/module_rst.py",
+    "docstring": "reStructuredText风格docstring测试模块\n\n这个模块演示了reStructuredText风格的文档字符串格式。",
+    "constants": [
+      {
+        "name": "API_KEY",
+        "value": "\"test-12345\"",
+        "lineno": 6
+      },
+      {
+        "name": "TIMEOUT",
+        "value": "30",
+        "lineno": 7
+      }
+    ],
+    "classes": [
+      {
+        "name": "Database",
+        "lineno": 10,
+        "bases": [],
+        "docstring": "数据库连接类。\n\n这个类用于管理数据库连接和执行查询操作。",
+        "methods": [
+          {
+            "name": "__init__",
+            "lineno": 16,
+            "params": [
+              {
+                "name": "self",
+                "type": "",
+                "default": ""
+              },
+              {
+                "name": "host",
+                "type": "str",
+                "default": ""
+              },
+              {
+                "name": "port",
+                "type": "int",
+                "default": ""
+              }
+            ],
+            "return_type": "",
+            "docstring": "初始化数据库连接。\n\n:param host: 数据库主机地址\n:type host: str\n:param port: 数据库端口号\n:type port: int",
+            "parsed_doc": {
+              "description": "初始化数据库连接。",
+              "args": [
+                {
+                  "name": "host",
+                  "type": "str",
+                  "desc": "数据库主机地址"
+                },
+                {
+                  "name": "port",
+                  "type": "int",
+                  "desc": "数据库端口号"
+                }
+              ],
+              "returns": [],
+              "raises": [],
+              "examples": ""
+            }
+          },
+          {
+            "name": "query",
+            "lineno": 27,
+            "params": [
+              {
+                "name": "self",
+                "type": "",
+                "default": ""
+              },
+              {
+                "name": "sql",
+                "type": "str",
+                "default": ""
+              }
+            ],
+            "return_type": "list",
+            "docstring": "执行SQL查询。\n\n:param sql: 要执行的SQL语句\n:type sql: str\n:return: 查询结果列表\n:rtype: list\n:raises ValueError: 当SQL语句为空时抛出",
+            "parsed_doc": {
+              "description": "执行SQL查询。",
+              "args": [
+                {
+                  "name": "sql",
+                  "type": "str",
+                  "desc": "要执行的SQL语句"
+                }
+              ],
+              "returns": [
+                {
+                  "type": "list",
+                  "desc": "查询结果列表"
+                }
+              ],
+              "raises": [
+                {
+                  "exception": "ValueError",
+                  "desc": "当SQL语句为空时抛出"
+                }
+              ],
+              "examples": ""
+            }
+          }
+        ]
+      }
+    ],
+    "functions": [
+      {
+        "name": "__init__",
+        "lineno": 16,
+        "params": [
+          {
+            "name": "self",
+            "type": "",
+            "default": ""
+          },
+          {
+            "name": "host",
+            "type": "str",
+            "default": ""
+          },
+          {
+            "name": "port",
+            "type": "int",
+            "default": ""
+          }
+        ],
+        "return_type": "",
+        "docstring": "初始化数据库连接。\n\n:param host: 数据库主机地址\n:type host: str\n:param port: 数据库端口号\n:type port: int",
+        "parsed_doc": {
+          "description": "初始化数据库连接。",
+          "args": [
+            {
+              "name": "host",
+              "type": "str",
+              "desc": "数据库主机地址"
+            },
+            {
+              "name": "port",
+              "type": "int",
+              "desc": "数据库端口号"
+            }
+          ],
+          "returns": [],
+          "raises": [],
+          "examples": ""
+        }
+      },
+      {
+        "name": "query",
+        "lineno": 27,
+        "params": [
+          {
+            "name": "self",
+            "type": "",
+            "default": ""
+          },
+          {
+            "name": "sql",
+            "type": "str",
+            "default": ""
+          }
+        ],
+        "return_type": "list",
+        "docstring": "执行SQL查询。\n\n:param sql: 要执行的SQL语句\n:type sql: str\n:return: 查询结果列表\n:rtype: list\n:raises ValueError: 当SQL语句为空时抛出",
+        "parsed_doc": {
+          "description": "执行SQL查询。",
+          "args": [
+            {
+              "name": "sql",
+              "type": "str",
+              "desc": "要执行的SQL语句"
+            }
+          ],
+          "returns": [
+            {
+              "type": "list",
+              "desc": "查询结果列表"
+            }
+          ],
+          "raises": [
+            {
+              "exception": "ValueError",
+              "desc": "当SQL语句为空时抛出"
+            }
+          ],
+          "examples": ""
+        }
+      },
+      {
+        "name": "divide",
+        "lineno": 41,
+        "params": [
+          {
+            "name": "a",
+            "type": "float",
+            "default": ""
+          },
+          {
+            "name": "b",
+            "type": "float",
+            "default": ""
+          }
+        ],
+        "return_type": "float",
+        "docstring": "除法函数，计算两个数的商。\n\n:param a: 被除数\n:type a: float\n:param b: 除数\n:type b: float\n:return: 两个数相除的结果\n:rtype: float",
+        "parsed_doc": {
+          "description": "除法函数，计算两个数的商。",
+          "args": [
+            {
+              "name": "a",
+              "type": "float",
+              "desc": "被除数"
+            },
+            {
+              "name": "b",
+              "type": "float",
+              "desc": "除数"
+            }
+          ],
+          "returns": [
+            {
+              "type": "float",
+              "desc": "两个数相除的结果"
+            }
+          ],
+          "raises": [],
+          "examples": ""
+        }
+      }
+    ]
+  }
+]

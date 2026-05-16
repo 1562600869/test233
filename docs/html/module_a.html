@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>module_a - API文档</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; display: flex; }
+        .sidebar { width: 250px; background: #2d3748; color: white; height: 100vh; overflow-y: auto; position: fixed; }
+        .sidebar-header { padding: 20px; border-bottom: 1px solid #4a5568; }
+        .sidebar-link { display: block; padding: 10px 20px; color: #e2e8f0; text-decoration: none; }
+        .sidebar-link:hover { background: #4a5568; }
+        .content { flex: 1; margin-left: 250px; padding: 40px; max-width: 900px; }
+        h1, h2, h3, h4 { color: #2d3748; margin: 20px 0 10px; }
+        p { margin: 10px 0; line-height: 1.6; color: #4a5568; }
+        code { background: #f7fafc; padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+        pre { background: #2d3748; color: #e2e8f0; padding: 20px; border-radius: 8px; overflow-x: auto; margin: 20px 0; }
+        pre code { background: none; padding: 0; color: inherit; }
+        li { margin: 8px 0; color: #4a5568; }
+        a { color: #3182ce; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h3>API 文档</h3>
+        </div>
+        <a href="../index.html" class="sidebar-link">首页</a>
+        <a href="../search.html" class="sidebar-link">搜索</a>
+        <a href="../html/module_a.html" class="sidebar-link">module_a</a><a href="../html/module_b.html" class="sidebar-link">module_b</a><a href="../html/module_google.html" class="sidebar-link">module_google</a><a href="../html/module_numpy.html" class="sidebar-link">module_numpy</a><a href="../html/module_rst.html" class="sidebar-link">module_rst</a>
+    </div>
+    
+            <div class="content">
+                <h1 id="module_a">module_a</h1>
+<br>
+<p>测试模块A - 用于测试重名类功能</p>
+<br>
+<h2 id="模块常量">模块常量</h2>
+<br>
+<li>&lt;code&gt;VERSION&lt;/code&gt; = &lt;code&gt;&quot;1.0.0&quot;&lt;/code&gt;</li>
+<br>
+<h2 id="类">类</h2>
+<br>
+<h3 id="user">User</h3>
+<br>
+<p>用户类A</p>
+<br>
+<p>这个类在module_a中定义</p>
+<br>
+<h4 id="方法">方法</h4>
+<br>
+<h4 id="__init__(self,-name:-str,-age:-int)">__init__(self, name: str, age: int)</h4>
+<br>
+<p>初始化用户</p>
+<br>
+<p>&lt;strong&gt;参数:&lt;/strong&gt;</p>
+<br>
+<li>&lt;code&gt;name&lt;/code&gt;: 用户名，这是一个很长的描述， 需要多行才能显示完整</li>
+<li>&lt;code&gt;age&lt;/code&gt;: 用户年龄</li>
+<br>
+<h2 id="函数">函数</h2>
+<br>
+<h4 id="__init__(self,-name:-str,-age:-int)">__init__(self, name: str, age: int)</h4>
+<br>
+<p>初始化用户</p>
+<br>
+<p>&lt;strong&gt;参数:&lt;/strong&gt;</p>
+<br>
+<li>&lt;code&gt;name&lt;/code&gt;: 用户名，这是一个很长的描述， 需要多行才能显示完整</li>
+<li>&lt;code&gt;age&lt;/code&gt;: 用户年龄</li>
+<br>
+<h4 id="process_user(user:-[user](../search.html?q=user))-->-bool">process_user(user: [User](../search.html?q=User)) -> bool</h4>
+<br>
+<p>处理用户</p>
+<br>
+<p>&lt;strong&gt;参数:&lt;/strong&gt;</p>
+<br>
+<li>&lt;code&gt;user&lt;/code&gt;: 要处理的用户对象， 类型是本模块中的User类</li>
+<br>
+<p>&lt;strong&gt;返回:&lt;/strong&gt;</p>
+<br>
+<li>: 处理是否成功</li>
+<br>
+            </div>
+        
+</body>
+</html>
